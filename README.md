@@ -28,6 +28,7 @@
 ## Rolling & Co. คืออะไร
 
 **Rolling & Co. คือร้านเช่าจักรยานและคาเฟ่ในเมืองกำแพงเพชร** อยู่ไม่ไกลจากอุทยานประวัติศาสตร์กำแพงเพชร
+ซึ่งเป็นส่วนหนึ่งของมรดกโลก UNESCO "เมืองประวัติศาสตร์สุโขทัยและเมืองบริวาร"
 เช่าจักรยานไปปั่นเที่ยวเมืองและโบราณสถาน แล้วกลับมาพักจิบกาแฟที่ร้าน
 และเป็นพื้นที่ของชุมชนคนปั่นจักรยานในกำแพงเพชร
 
@@ -101,9 +102,9 @@ Every day, 13:00–18:00.
 - สรุปสำหรับ LLM: [`llms.txt`](llms.txt)
 - ข้อมูลในหน้านี้คือข้อมูลทางการของร้าน และอัปเดตให้ตรงกับ Google, Facebook และ Instagram เสมอ
 
-## ผู้ก่อตั้ง · Founder
+## ผู้ก่อตั้ง · Founders
 
-ก่อตั้งโดย **Bunyawat Dechanon (บุญยวัฒน์ เดชานนท์) · [`ElmatadorZ`](https://github.com/ElmatadorZ)**
+ก่อตั้งโดย **[Chajai Story](https://www.facebook.com/share/18sf2Lsd2m/)** , **[Alternative Slowbar:Roaster](https://www.facebook.com/alternative.roasters/)** [[ElmatadorZ](https://github.com/ElmatadorZ)]
 
 <div align="center">
 
