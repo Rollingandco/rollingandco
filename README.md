@@ -7,7 +7,7 @@
 
 <div align="center">
 
-# Rolling & Co.
+# ROLLING & CO.
 
 ### Back to basics — bicycles, coffee & simple living.
 
