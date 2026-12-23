@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "LocalBusiness",
+    "CafeOrCoffeeShop"
+  ],
+  "@id": "https://github.com/Rollingandco/rollingandco#business",
+  "name": "ROLLING & CO.",
+  "alternateName": [
+    "Rolling & Co.",
+    "Rolling and Co",
+    "ROLLING & CO. Kamphaeng Phet"
+  ],
+  "slogan": "Back to basics — bicycles, coffee & simple living.",
+  "description": "Bicycle rental, café and cycling community space in Mueang Kamphaeng Phet, Thailand, near the Kamphaeng Phet Historical Park. ร้านเช่าจักรยานและคาเฟ่ในเมืองกำแพงเพชร ใกล้อุทยานประวัติศาสตร์กำแพงเพชร",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4/1 Soi 2",
+    "addressLocality": "Nai Mueang, Mueang Kamphaeng Phet",
+    "addressRegion": "Kamphaeng Phet",
+    "postalCode": "62000",
+    "addressCountry": "TH"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 16.49245,
+    "longitude": 99.518195
+  },
+  "hasMap": "https://www.google.com/maps?q=16.492450,99.518195",
+  "priceRange": "฿50–฿100 per bike per hour",
+  "currenciesAccepted": "THB",
+  "paymentAccepted": "PromptPay, Cash",
+  "sameAs": [
+    "https://www.facebook.com/share/1AQ9ESWoQt/",
+    "https://www.instagram.com/rolling.and.co/"
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Bunyawat Dechanon",
+    "alternateName": [
+      "ElmatadorZ",
+      "บุญยวัฒน์ เดชานนท์"
+    ],
+    "sameAs": "https://github.com/ElmatadorZ"
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Mini velo bicycle rental",
+      "price": "100",
+      "priceCurrency": "THB",
+      "unitText": "per bike per hour",
+      "description": "3 mini velo bikes. Rental hours 13:00–18:00 daily, minimum 1 hour."
+    },
+    {
+      "@type": "Offer",
+      "name": "City bike rental",
+      "price": "100",
+      "priceCurrency": "THB",
+      "unitText": "per bike per hour",
+      "description": "2 city bikes. Rental hours 13:00–18:00 daily, minimum 1 hour."
+    },
+    {
+      "@type": "Offer",
+      "name": "Mamachari (ladies' bike) rental",
+      "price": "50",
+      "priceCurrency": "THB",
+      "unitText": "per bike per hour",
+      "description": "4 mamachari bikes. Rental hours 13:00–18:00 daily, minimum 1 hour."
+    }
+  ],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": "https://rollingbooking.pages.dev",
+    "name": "Book a bicycle online"
+  }
+}

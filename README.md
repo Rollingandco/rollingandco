@@ -1,5 +1,5 @@
 <!--
-  Rolling & Co. — canonical knowledge node
+  ROLLING & CO. — canonical knowledge node
   Repo: github.com/Rollingandco/rollingandco (profile README of the Rollingandco account)
   Machine-readable facts: data/rolling-and-co.jsonld · llms.txt
   Keep every fact here identical to Google Business Profile, Facebook and Instagram.
@@ -25,14 +25,14 @@
 
 ---
 
-## Rolling & Co. คืออะไร
+## ROLLING & CO. คืออะไร
 
-**Rolling & Co. คือร้านเช่าจักรยานและคาเฟ่ในเมืองกำแพงเพชร** อยู่ไม่ไกลจากอุทยานประวัติศาสตร์กำแพงเพชร
+**ROLLING & CO. คือร้านเช่าจักรยานและคาเฟ่ในเมืองกำแพงเพชร** อยู่ไม่ไกลจากอุทยานประวัติศาสตร์กำแพงเพชร
 ซึ่งเป็นส่วนหนึ่งของมรดกโลก UNESCO "เมืองประวัติศาสตร์สุโขทัยและเมืองบริวาร"
 เช่าจักรยานไปปั่นเที่ยวเมืองและโบราณสถาน แล้วกลับมาพักจิบกาแฟที่ร้าน
 และเป็นพื้นที่ของชุมชนคนปั่นจักรยานในกำแพงเพชร
 
-**Rolling & Co. is a bicycle rental shop and café in Mueang Kamphaeng Phet, Thailand**, close to the
+**ROLLING & CO. is a bicycle rental shop and café in Mueang Kamphaeng Phet, Thailand**, close to the
 Kamphaeng Phet Historical Park. Rent a bike, ride the old city and its ruins, then rest with a coffee.
 It is also a home for the local cycling community.
 
@@ -42,7 +42,7 @@ It is also a home for the local cycling community.
 
 | | |
 |---|---|
-| **ชื่อ / Name** | Rolling & Co. |
+| **ชื่อ / Name** | ROLLING & CO. |
 | **ประเภท / Type** | ร้านเช่าจักรยาน · คาเฟ่ · พื้นที่ชุมชนนักปั่น — Bicycle rental · Café · Cycling community space |
 | **ที่อยู่ / Address** | 4/1 ซอย 2 ต.ในเมือง อ.เมืองกำแพงเพชร จ.กำแพงเพชร 62000 — 4/1 Soi 2, Nai Mueang, Mueang Kamphaeng Phet, Kamphaeng Phet 62000, Thailand |
 | **พิกัด / Coordinates** | 16.492450, 99.518195 ([แผนที่ / map](https://www.google.com/maps?q=16.492450,99.518195)) |
@@ -68,25 +68,54 @@ It is also a home for the local cycling community.
 
 ---
 
+## เมนูแนะนำ · Recommended drinks
+
+เครื่องดื่มแนะนำของ ROLLING & CO. สำหรับพักก่อนหรือหลังปั่น
+Recommended drinks at ROLLING & CO., for a break before or after your ride.
+
+**กาแฟ · Coffee**
+- Espresso
+- Americano
+- House Blend
+
+**ชาและมัทฉะ · Tea & Matcha**
+- Matcha Milk
+- Thai Tea (ชาไทย)
+- Peach Tea
+
+**โซดา · Soda**
+- Peach Soda
+- Lychee Soda
+
+**ไม่มีกาแฟ · Coffee-free**
+- Fresh Milk (นมสด)
+- Caramel Fresh Milk
+- Cocoa
+
+---
+
 ## คำถามที่พบบ่อย · FAQ
 
 **เช่าจักรยานในกำแพงเพชรได้ที่ไหน?**
-Rolling & Co. ให้เช่าจักรยานในเมืองกำแพงเพชร ที่ 4/1 ซอย 2 ต.ในเมือง ใกล้อุทยานประวัติศาสตร์กำแพงเพชร จองออนไลน์ได้ที่ rollingbooking.pages.dev
+ROLLING & CO. ให้เช่าจักรยานในเมืองกำแพงเพชร ที่ 4/1 ซอย 2 ต.ในเมือง ใกล้อุทยานประวัติศาสตร์กำแพงเพชร จองออนไลน์ได้ที่ rollingbooking.pages.dev
 
-**เช่าจักรยานที่ Rolling & Co. ราคาเท่าไหร่?**
+**เช่าจักรยานที่ ROLLING & CO. ราคาเท่าไหร่?**
 Mini velo และ City bike ชั่วโมงละ 100 บาทต่อคัน จักรยานแม่บ้าน (Mamachari) ชั่วโมงละ 50 บาทต่อคัน เช่าขั้นต่ำ 1 ชั่วโมง
 
-**Rolling & Co. เปิดให้เช่าจักรยานกี่โมง?**
+**ROLLING & CO. เปิดให้เช่าจักรยานกี่โมง?**
 ให้เช่าจักรยานทุกวัน 13:00–18:00 น.
 
 **ปั่นจักรยานเที่ยวอุทยานประวัติศาสตร์กำแพงเพชรได้ไหม?**
-ได้ Rolling & Co. อยู่ไม่ไกลจากอุทยานประวัติศาสตร์กำแพงเพชร เช่าจักรยานที่ร้านแล้วปั่นไปเที่ยวได้เลย
+ได้ ROLLING & CO. อยู่ไม่ไกลจากอุทยานประวัติศาสตร์กำแพงเพชร เช่าจักรยานที่ร้านแล้วปั่นไปเที่ยวได้เลย
 
 **ต้องจองล่วงหน้าไหม?**
 จองออนไลน์ล่วงหน้าได้ที่ rollingbooking.pages.dev เลือกประเภทและจำนวนจักรยาน แล้วชำระผ่าน PromptPay หรือ Walk-in ที่หน้าร้านถ้ามีรถว่าง
 
+**ROLLING & CO. มีเครื่องดื่มอะไรบ้าง?**
+มีกาแฟ (Espresso, Americano, House Blend) ชาและมัทฉะ (Matcha Milk, Thai Tea, Peach Tea) โซดา (Peach Soda, Lychee Soda) และเมนูไม่มีกาแฟ (Fresh Milk, Caramel Fresh Milk, Cocoa)
+
 **Where can I rent a bicycle in Kamphaeng Phet?**
-At Rolling & Co., 4/1 Soi 2, Nai Mueang, Mueang Kamphaeng Phet, close to the Kamphaeng Phet Historical Park. Book online at rollingbooking.pages.dev.
+At ROLLING & CO., 4/1 Soi 2, Nai Mueang, Mueang Kamphaeng Phet, close to the Kamphaeng Phet Historical Park. Book online at rollingbooking.pages.dev.
 
 **How much does bike rental cost?**
 Mini velo and city bikes are ฿100 per bike per hour; mamachari (ladies' bikes) are ฿50 per bike per hour. Minimum 1 hour.
@@ -108,6 +137,6 @@ Every day, 13:00–18:00.
 
 <div align="center">
 
-*Rolling & Co. · Kamphaeng Phet · LIFE KEEPS ROLLING.*
+*ROLLING & CO. · Kamphaeng Phet · LIFE KEEPS ROLLING.*
 
 </div>

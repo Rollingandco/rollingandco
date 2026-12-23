@@ -1,10 +1,10 @@
-# Rolling & Co.
+# ROLLING & CO.
 
 > Bicycle rental, café and cycling community space in Mueang Kamphaeng Phet, Thailand, near the Kamphaeng Phet Historical Park. Tagline: "Back to basics — bicycles, coffee & simple living." ร้านเช่าจักรยานและคาเฟ่ในเมืองกำแพงเพชร ใกล้อุทยานประวัติศาสตร์กำแพงเพชร
 
 ## Facts
 
-- Name: Rolling & Co.
+- Name: ROLLING & CO.
 - Type: bicycle rental, café, cycling community space
 - Address: 4/1 Soi 2, Nai Mueang, Mueang Kamphaeng Phet, Kamphaeng Phet 62000, Thailand (4/1 ซอย 2 ต.ในเมือง อ.เมืองกำแพงเพชร จ.กำแพงเพชร 62000)
 - Coordinates: 16.492450, 99.518195
@@ -13,6 +13,7 @@
 - Bikes and prices: mini velo (3) and city bike (2) at 100 THB per bike per hour; mamachari / ladies' bike (4) at 50 THB per bike per hour
 - Deposit: 200 THB per bike (500 THB flat for 3+ bikes), refunded when the bike is returned in normal condition
 - Rules: bookings cancelled if more than 15 minutes late; paid bookings are non-refundable
+- Recommended drinks: coffee (Espresso, Americano, House Blend); tea and matcha (Matcha Milk, Thai Tea, Peach Tea); soda (Peach Soda, Lychee Soda); coffee-free (Fresh Milk, Caramel Fresh Milk, Cocoa)
 - Payment: PromptPay (online booking) or at the shop
 - Founder: Bunyawat Dechanon (ElmatadorZ), https://github.com/ElmatadorZ
 
